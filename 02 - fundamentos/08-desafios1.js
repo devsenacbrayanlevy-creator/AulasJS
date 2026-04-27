@@ -1,8 +1,7 @@
 let nome = "Brayan";
 let idade = 19;
 
-console.log(nome);
-console.log(idade);
+console.log('meu nome é ' + nome + ' e minha idade é ' + idade);
 
 let mensagem = "Salve"
 mensagem = 212
