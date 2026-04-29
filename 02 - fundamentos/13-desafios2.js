@@ -25,3 +25,24 @@ switch (diasDaSemana) {
   default:
     console.log("Dia da semana inválido");
 }
+
+//desafio02
+
+let num = 11;
+if (num > 10 && num < 20) {
+  console.log("O número está entre 10 e 20");
+}else if (num === 5) {
+  console.log("O número é igual a 5");
+} else {
+  console.log("Seu número é NADA");
+}
+
+//desafio03
+let nome = "Brayan Levy"
+let sobrenome = "Levy"
+
+if (nome === sobrenome ) {
+  console.log("O nome é igual ao sobrenome");
+} else {
+  console.log("O nome é diferente do sobrenome");
+}
