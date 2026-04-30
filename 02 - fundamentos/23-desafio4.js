@@ -18,7 +18,7 @@ function calcularMediaAritmetica(numeros) {
   return soma / numeros.length;
 }
 
-console.log(calcularMediaAritmetica([1, 2, 3, 4, 5])); // Imprime 3
+console.log(calcularMediaAritmetica([2, 4, 6, 8])); // Imprime 5
 
 //desafio 3
 function converterParaCaixaAlta(texto) {
